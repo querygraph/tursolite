@@ -4,8 +4,9 @@ default_edition: full
 
 # Publication contract
 
-This repository owns the code, the manual in `docs/tursolite-manual.md`, and the
-cover and headboard in `cover/`. FirstPair owns catalog entries, stable download
+This repository owns the code, the manual in `docs/tursolite-manual.md`, the cover and
+headboard in `cover/`, and the blog post in `docs/blog/tursolite/` (querygraph.ai,
+`BLOG_VERSION=0.2.0`). FirstPair owns catalog entries, stable download
 and reader routes, and Blob manifests. Follow the shared `~/src/firstpair/AGENTS.md`
 publication rules.
 
